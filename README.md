@@ -8,10 +8,11 @@ Je m’intéresse à la continuité de service. Dans mon projet de fin d’étud
 
 **[Explorer le portfolio réseau et les travaux pratiques](https://github.com/MouadLagzouli/network-security-labs)**
 
-## Projets réseau
+## Projets réseau et sécurité
 
 | Projet | Travail réalisé |
 | --- | --- |
+| [Mini-SOC Wazuh](https://github.com/MouadLagzouli/mini-soc-wazuh) · **En cours** | Conception d’un mini-SOC pour une PME fictive avec Wazuh, Suricata et Sysmon. Architecture et scénarios d’attaque définis, déploiement à venir. |
 | [Cisco SD-WAN multisite](https://github.com/MouadLagzouli/network-security-labs/tree/main/SD-WAN) | Simulation en équipe sous PNETLab. Vérification des tunnels IPsec et des routes OMP, puis test de bascule depuis vManage. |
 | [FortiGate HA](https://github.com/MouadLagzouli/network-security-labs/tree/main/FortiGate-HA) · **En cours** | Configuration de deux FortiGate 100F en mode actif-passif dans un projet d’équipe à IRIS Toulouse. |
 | [VLAN et routage inter-VLAN](https://github.com/MouadLagzouli/network-security-labs/tree/main/VLAN-InterVLAN) | Segmentation d’un LAN et tests de communication au sein d’un VLAN et entre VLAN. |
